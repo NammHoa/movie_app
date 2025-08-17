@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Store5AE"
+        tools:targetApi="31">
+        <activity
+            android:name=".ThanhToanThanhCong"
+            android:exported="false" />
+        <activity
+            android:name="food.PaymentDetailsActivity"
+            android:exported="false" />
+        <activity
+            android:name="food.GioHangActivity"
+            android:exported="false" />
+        <activity
+            android:name="food.ShoppingCartActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ShoppingCart"
+            android:exported="true" />
+        <activity
+            android:name="food.HomeFoodUserActivity"
+            android:exported="true" />
+        <activity
+            android:name="food.DetailFoodUser"
+            android:exported="true" />
+        <activity
+            android:name="food.ProductFoodUser"
+            android:exported="true" />
+        <activity
+            android:name=".Choosefood"
+            android:exported="true" />
+        <activity
+            android:name=".DetailUserActivity"
+            android:exported="true" />
+        <activity
+            android:name=".profileActivityAdmin"
+            android:exported="true" />
+        <activity
+            android:name=".ProfileUserActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ProductActivity"
+            android:exported="true" />
+        <activity
+            android:name="food.HomeFoodActivity"
+            android:exported="true" />
+        <activity
+            android:name="food.DetailFood"
+            android:exported="false" />
+        <activity
+            android:name="food.UpdateFood"
+            android:exported="false" />
+        <activity
+            android:name="food.Uploadfood"
+            android:exported="true" />
+        <activity
+            android:name=".Home"
+            android:exported="true" />
+        <activity
+            android:name=".UpdateActivity"
+            android:exported="false" />
+        <activity
+            android:name=".DetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".UploadActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".SignUpActivity"
+            android:exported="false" />
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true" />
+    </application>
+
+</manifest>

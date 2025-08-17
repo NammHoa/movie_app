@@ -1,0 +1,44 @@
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context="food.ProductFoodUser">
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="43dp"
+        android:layout_alignParentStart="true"
+        android:layout_marginStart="11dp"
+
+        android:id="@+id/btnBackHomeFood"
+        android:layout_marginTop="30dp"
+        android:layout_marginEnd="-3dp"
+        android:layout_toStartOf="@+id/searchProductFood"
+        android:src="@drawable/arrow_ic" />
+
+    <androidx.appcompat.widget.SearchView
+        android:id="@+id/searchProductFood"
+        android:layout_width="347dp"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="30dp"
+        android:layout_marginEnd="12dp"
+        android:background="@drawable/orange_border"
+        android:focusable="false"
+        app:iconifiedByDefault="false"
+        app:queryHint="Search..."
+        app:searchHintIcon="@null"
+        app:searchIcon="@drawable/ic_search" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rycProductFood"
+        android:layout_width="match_parent"
+        android:layout_height="730dp"
+        android:layout_below="@id/searchProductFood"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="40dp"
+        android:scrollbars="vertical" />
+
+</RelativeLayout>

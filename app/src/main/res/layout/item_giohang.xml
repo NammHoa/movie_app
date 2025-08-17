@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal">
+    <LinearLayout
+        android:layout_marginTop="5dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <ImageView
+            android:layout_gravity="center"
+            android:id="@+id/ivHinhGioHang"
+            android:layout_width="120dp"
+            android:layout_height="120dp"/>
+
+    </LinearLayout>
+    <LinearLayout
+        android:layout_marginTop="5dp"
+        android:padding="5dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <TextView
+            android:id="@+id/txttenSPGH"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="25dp"
+            android:textStyle="bold"
+            android:gravity="center"
+
+            android:hint="Tên Sản Phẩm trong giỏ hàng"/>
+        <TextView
+            android:id="@+id/txtgiaSPGH"
+            android:layout_marginTop="5dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="20dp"
+            android:gravity="center"
+            android:text="Giá sản phẩm trong giỏ"/>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:orientation="horizontal"
+            android:gravity="center">
+            <Button
+                android:focusable="false"
+                android:id="@+id/btnTru"
+                android:layout_width="60dp"
+                android:layout_height="wrap_content"
+                android:textSize="25sp"
+                android:text="-"/>
+            <Button
+                android:focusable="false"
+                android:id="@+id/btngiatri"
+                android:layout_width="90dp"
+                android:layout_height="wrap_content"
+                android:textSize="30sp"
+                android:background="@null"
+              android:text="0"/>
+            <Button
+                android:focusable="false"
+                android:id="@+id/btnCong"
+                android:layout_width="60dp"
+                android:layout_height="wrap_content"
+                android:textSize="25sp"
+                android:text="+"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+
+</LinearLayout>
